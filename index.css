@@ -1,0 +1,130 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body styling */
+body {
+    display: flex;
+    flex-direction: column; /* Stack heading and form vertically */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0ad3ee, #24c4a8);
+    color: #fff;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+/* Form container */
+.form {
+    background-color: rgba(24, 172, 165, 0.95);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 320px;
+}
+
+/* Subsection styling (From / To) */
+.from, .to {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Labels */
+.from p, .to p {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Input fields */
+.from input, .to input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Dropdown + flag wrapper */
+.from div, .to div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(255,255,255,0.2);
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+/* Flag images */
+.from img, .to img {
+    width: 32px;
+    height: 32px;
+    border-radius: 5px;
+    border: 1px solid #fff;
+}
+
+/* Dropdown styling */
+.currencyDropdown {
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 0.9rem;
+}
+
+/* Swap icon */
+.fa-arrow-right-arrow-left {
+    font-size: 1.5rem;
+    color: #fff;
+    cursor: pointer;
+    align-self: center;
+    transition: transform 0.3s ease;
+}
+
+.fa-arrow-right-arrow-left:hover {
+    transform: rotate(180deg);
+}
+
+/* Optional button styling (if you use button later) */
+.btn button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #fff;
+    color: #18aca5;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 400px) {
+    .form {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+}
